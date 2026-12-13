@@ -1,0 +1,10 @@
+# Firmware compilado
+Firmware/**/Debug/
+Firmware/**/Release/
+
+# KiCad: histórico, backups e travas
+**/.history/
+**/*-backups/
+**/*.lck
+**/*.kicad_prl
+**/fp-info-cache

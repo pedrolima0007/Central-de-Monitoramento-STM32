@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "bluepill_stm32f103c") (type "KiCad") (uri "C:/Users/luisa/Downloads/KiCad_BluePill_STM32F103C8T6_Schematic_Footprint-main/KiCad_BluePill_STM32F103C8T6_Schematic_Footprint-main/bluepill_stm32f103c.kicad_sym") (options "") (descr ""))
+)
